@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三角洲七夕计划</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="game-container">
+            <div class="game-header">
+                <h1>三角洲七夕计划</h1>
+                <div class="game-info">
+                    <span id="score">得分: 0</span>
+                    <span id="timer">剩余时间: 3:00</span>
+                    <span id="moves">步数: 0</span>
+                </div>
+                <div class="progress-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+            </div>
+            <div class="game-board">
+                <!-- 游戏格子将通过JavaScript动态生成 -->
+            </div>
+            <div class="game-controls">
+                <button id="restart-btn">重新开始</button>
+            </div>
+        </div>
+        
+        <!-- 消除榜 -->
+        <div class="statistics-container">
+            <h3>消除榜</h3>
+            <div id="image-statistics" class="image-statistics">
+                <!-- 统计信息将通过JavaScript动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 胜利提示模态框 -->
+    <div id="win-modal" class="modal">
+        <div class="modal-content">
+            <h2>七夕快乐！ 猛猛得吃！</h2>
+            <p id="final-score">最终得分: 0</p>
+            <p id="final-moves">总步数: 0</p>
+            <button id="play-again-btn">必出非洲之心</button>
+        </div>
+    </div>
+
+    <!-- 彩蛋提示模态框 -->
+    <div id="easter-egg-modal" class="modal easter-egg">
+        <div class="modal-content easter-egg-content">
+            <p>感谢你！正义使者！</p>
+        </div>
+    </div>
+
+    <script src="generator.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
